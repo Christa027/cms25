@@ -1,0 +1,4 @@
+name: fhooe/donaufestwochen
+label: 'Donaufestwochen'
+dependencies:
+  - bootstrap-package/full

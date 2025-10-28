@@ -1,0 +1,28 @@
+plugin:
+  bootstrap_package:
+    settings:
+      scss:
+        primary: '#eb3e4a'
+        secondary: '#013859'
+    view:
+      layoutRootPath: 'EXT:donaufestwochen/Resources/Private/Layouts/'
+      partialRootPath: 'EXT:donaufestwochen/Resources/Private/Partials/'
+      templateRootPath: 'EXT:donaufestwochen/Resources/Private/Templates/'
+  bootstrap_package_contentelements:
+    view:
+      layoutRootPath: 'EXT:donaufestwochen/Resources/Private/Layouts/ContentElements/'
+      partialRootPath: 'EXT:donaufestwochen/Resources/Private/Partials/ContentElements/'
+      templateRootPath: 'EXT:donaufestwochen/Resources/Private/Templates/ContentElements/'
+page:
+  logo:
+    file: 'EXT:donaufestwochen/Resources/Public/Images/logo.svg'
+    fileInverted: 'EXT:donaufestwochen/Resources/Public/Images/logo-inverted.svg'
+    width: 192
+    alt: 'My Site Package'
+    linktitle: 'My Site Package'
+  favicon:
+    file: 'EXT:donaufestwochen/Resources/Public/Icons/favicon.ico'
+  fluidtemplate:
+    layoutRootPath: 'EXT:donaufestwochen/Resources/Private/Layouts/Page/'
+    partialRootPath: 'EXT:donaufestwochen/Resources/Private/Partials/Page/'
+    templateRootPath: 'EXT:donaufestwochen/Resources/Private/Templates/Page/'

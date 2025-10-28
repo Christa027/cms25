@@ -1,0 +1,21 @@
+page {
+    includeCSS {
+        theme = EXT:donaufestwochen/Resources/Public/Scss/Theme/theme.scss
+    }
+
+    includeJSLibs {
+
+    }
+
+    includeJS {
+
+    }
+
+    includeJSFooterlibs {
+
+    }
+
+    includeJSFooter {
+        donaufestwochen_scripts = EXT:donaufestwochen/Resources/Public/JavaScript/main.js
+    }
+}
